@@ -1,0 +1,10 @@
+{
+  "name": "replycue",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-10-01",
+  "workers_dev": true,
+  "ai": {"binding": "AI"},
+  "ratelimits": [
+    {"name": "REPLY_LIMIT", "namespace_id": "91741", "simple": {"limit": 10, "period": 60}}
+  ]
+}
